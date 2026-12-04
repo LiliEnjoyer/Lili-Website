@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lili - Tekken 8 Gameplay Guide</title>
+    
+    <link rel="stylesheet" href="lili.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>LILI</h1>
+         <img src="Lili Images/images (1).jpg" alt="Lili from Tekken 8">
+        <p>TEKKEN 8 CHARACTER GAMEPLAY ANALYSIS</p>
+
+        <nav>
+            <a href="#overview">Overview</a>
+            <a href="#pros">Pros</a>
+            <a href="#cons">Cons</a>
+            <a href="#verdict">Verdict</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="overview">
+            <h2>Gameplay Overview</h2>
+
+            <p>
+                Lili is a movement-oriented fighter in Tekken 8
+                who specializes in evasive movement, spacing,
+                and counter-attacks. Her excellent sidestep
+                allows her to avoid attacks and punish opponents
+                who leave themselves vulnerable.
+            </p>
+
+            <p>
+                Her gameplay rewards players who understand
+                movement, timing, and proper spacing.
+            </p>
+        </section>
+
+        <section id="pros">
+            <h2>Pros - Strengths</h2>
+
+            <div class="pros-card">
+
+                <h3>1. Excellent Sidestep</h3>
+                <p>
+                    Lili has exceptional lateral movement,
+                    allowing her to evade attacks and create
+                    opportunities for counter-attacks.
+                </p>
+
+                <h3>2. Strong Mid-Range Attacks</h3>
+                <p>
+                    Her attacks have good reach, allowing
+                    her to pressure opponents and control
+                    distance.
+                </p>
+
+                <h3>3. Powerful Counter-Hit Tools</h3>
+                <p>
+                    Lili can punish opponents who attack
+                    carelessly with counter-hit moves
+                    that can lead to damaging combos.
+                </p>
+
+                <h3>4. Versatile Playstyle</h3>
+                <p>
+                    She can play defensively by baiting
+                    opponents or aggressively through
+                    stance-based pressure and mix-ups.
+                </p>
+
+            </div>
+        </section>
+
+        <section id="cons">
+            <h2>Cons - Weaknesses</h2>
+
+            <div class="cons-card">
+
+                <h3>1. Weak Tracking on Many Moves</h3>
+                <p>
+                    Several of her important attacks can
+                    be avoided through sidestepping,
+                    making attack direction important.
+                </p>
+
+                <h3>2. Some Slow Attacks</h3>
+                <p>
+                    Some of her stronger moves have
+                    relatively slow startup, making
+                    them vulnerable to interruption.
+                </p>
+
+                <h3>3. Requires Good Timing</h3>
+                <p>
+                    Her movement and evasive tools
+                    require proper timing to be effective.
+                    Poor decisions can leave her open
+                    to punishment.
+                </p>
+
+                <h3>4. Stance Knowledge Required</h3>
+                <p>
+                    Players need to understand her
+                    back-turned and stance options
+                    to maximize her offensive potential.
+                </p>
+
+            </div>
+        </section>
+
+        <section id="verdict">
+            <h2>Final Verdict</h2>
+
+            <p>
+                Lili is a strong choice for players who
+                enjoy movement-based gameplay, defensive
+                techniques, and punishing opponents'
+                mistakes. However, mastering her requires
+                good timing, spacing, and knowledge of
+                her available moves.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>TEKKEN 8 - LILI GAMEPLAY ANALYSIS</p>
+        <p>Created for educational purposes.</p>
+    </footer>
+
+</body>
+</html>
